@@ -1,0 +1,5 @@
+#dependencias
+node_modules/
+##### a coisa que você colocar não vai subir para o git hub
+#variaveis
+.env
